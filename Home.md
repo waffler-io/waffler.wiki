@@ -24,7 +24,7 @@ interface B
 ```
 
 It's very clear that the interface `B` is more descriptive in what is it doing than the interface `A`. Of course we can achieve the same
-results using docblocks, but documentation is not the purpose of this package. The appeal of this package is: **The interface `B` is almost ready to use, and the interface `A` needs an concrete implementation in order to use it**.
+results using docblocks, but documentation is not the purpose of this package. The appeal of this package is: **The interface `B` is almost ready to use, and the interface `A` needs an concrete implementation if you want to use it**.
 
 ## What this package do is...
 This package can create an implementation for your interfaces at runtime, all you need to do is annotate the interface with the Attributes
