@@ -21,7 +21,7 @@ interface A
 ```
 
 The method `foo` has a `Get` attribute. When the developer call this method, waffler will perform a `GET <base_uri>/foo/bar` request.
-All the verb attributes are available under the namespace `Waffler\Attributes\Verbs`.
+All the verb attributes are available under the namespace `Waffler\Waffler\Attributes\Verbs`.
 
 The available attributes under this namespace are:
 - Get
@@ -62,7 +62,7 @@ interface UsersApi
 
 Now the package has information about how the parameters interacts with the request. In the method `createUser`, the `$body` parameter is the json that will go in the body of the request. In the method `getUserById`, the `$id` parameter is the value that will replace the `{id}` placeholder in the path of the request URL.
 
-There are 14 Request Attributes and they are under the `Waffler\Attributes\Request` namespace.
+There are 14 Request Attributes and they are under the `Waffler\Waffler\Attributes\Request` namespace.
 
 - `Body` Indicates which parameter is the body of the request and optionally the mime type. The annotated parameter must be a `string`.
 
@@ -93,7 +93,7 @@ There are 14 Request Attributes and they are under the `Waffler\Attributes\Reque
 - `Timeout` This attribute is used to annotate the method. It sets the Request Timeout in miliseconds.
 
 ### Utils
-This kind of attribute instructs Waffler to perform certain behaviours when the method is called. There are only 4 utility attributes and they are under the `Waffler\Attributes\Utils` namespace.
+This kind of attribute instructs Waffler to perform certain behaviours when the method is called. There are only 4 utility attributes and they are under the `Waffler\Waffler\Attributes\Utils` namespace.
 
 - `NestedResource` This utility attribute are a very special one. It instructs Waffler to consider the method return type as another Client interface. This means that when you invoke the method with this annotation, rather than performing a request, it will return another interface instance with the "parent" interface configuration (same `base_uri`, etc...). You can see an working example by clicking [here](https://github.com/waffler-io/waffler/blob/main/examples/nested_resources.php).
 
@@ -111,7 +111,7 @@ This kind of attribute instructs Waffler to perform certain behaviours when the 
  Let's imagine in this example that the only part we need is the `data`, if you method has `#[Unrap('data')]`, the method return value will be only this part of the body.
 
 ### Auth
-This kind of attributes provides a set of attributes that reduces common thing you would probably do when providing authorization parameters. There are 4 attributes under the `Waffler\Attributes\Auth` namespace, and they are:
+This kind of attributes provides a set of attributes that reduces common thing you would probably do when providing authorization parameters. There are 4 attributes under the `Waffler\Waffler\Attributes\Auth` namespace, and they are:
 
 See [auth](https://docs.guzzlephp.org/en/stable/request-options.html#auth) on Guzzle's documentation.
 
