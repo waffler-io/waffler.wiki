@@ -35,7 +35,7 @@ The available attributes under this namespace are:
 You can set values in the request URL. Request URL are not static values, you will see more in the next section about Request Attributes.
 
 ### Request
-This kind of attribute is related to the data thath is sent in the request. Let's see an practical example:
+This kind of attribute is related to the data thath is sent in the request. Let's see a practical example:
 Look the interface bellow, is an empty, regular PHP 8 interface. Waffler has no information about how the methods and parameters
 interacts with the request.
 
@@ -115,7 +115,7 @@ This kind of attributes provides a set of attributes that reduces common thing y
 
 See [auth](https://docs.guzzlephp.org/en/stable/request-options.html#auth) on Guzzle's documentation.
 
-- `Bearer` Indicates that the parameter value is an bearer token.  The annotated parameter must be an `string`
+- `Bearer` Indicates that the parameter value is an bearer token.  The annotated parameter must be a `string`
 
 - `Basic` The annotated parameter must be an `array<string>`
 
