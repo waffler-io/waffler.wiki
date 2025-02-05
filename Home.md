@@ -28,6 +28,6 @@ results using docblocks, but documentation is not the purpose of this package. T
 
 ## What this package do is...
 This package can create an implementation for your interfaces at runtime, all you need to do is annotate the interface with the Attributes
-that this package provides and use the [Factory](https://github.com/waffler-io/waffler/blob/1c4dbd64be7c8239affdb29b3074cdea69b4a13a/src/Waffler/Client/Factory.php#L26) to generate the implementation.
+that this package provides and use the [Factory](https://github.com/waffler-io/waffler/blob/main/src/Waffler/Client/Factory.php#L50) to generate the implementation.
 
 To see a working example, [click here](https://github.com/waffler-io/waffler/blob/main/examples/basic_crud.php).
